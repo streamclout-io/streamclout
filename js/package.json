@@ -1,0 +1,47 @@
+{
+  "name": "streamclout",
+  "version": "0.1.0",
+  "description": "Get Spotify play counts, monthly listeners, album streams and charts in JavaScript from the streamclout.io API. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "spotify",
+    "spotify play counts",
+    "spotify streams",
+    "monthly listeners",
+    "music charts",
+    "music data",
+    "api client",
+    "streamclout"
+  ],
+  "author": "streamclout.io",
+  "license": "MIT",
+  "homepage": "https://streamclout.io/api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/streamclout-io/streamclout.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/streamclout-io/streamclout/issues"
+  }
+}
