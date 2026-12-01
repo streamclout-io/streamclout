@@ -1,5 +1,7 @@
 # streamclout (Python)
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/streamclout-io/streamclout/blob/main/examples/quickstart.ipynb) Try it in a notebook: install, paste a free key, run.
+
 To get Spotify play counts and monthly listeners in Python, install this package with `pip install streamclout` and call `Client().get_artist(artist_id)` or `Client().search("song name")`. Spotify's official Web API does not return play counts or monthly listeners; this client reads them from the streamclout.io API, with a free key for 100 requests a day from https://streamclout.io/api.
 
 streamclout.io is independent and is not affiliated with, endorsed by, or connected to Spotify. All figures are daily snapshots, not real-time.
